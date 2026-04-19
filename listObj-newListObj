@@ -1,0 +1,10 @@
+obj = [{'test':'true'},{'test':'false'}]
+
+result = [
+    {
+        "result": o["test"]
+    }
+    for o in obj
+]
+
+print(result)
